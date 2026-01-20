@@ -1,0 +1,52 @@
+.g-container
+{
+    max-width:  100%;
+    padding: 0 15px;
+    /* margin: 0 auto; */
+  
+}
+a{
+    text-decoration: none;
+}
+.g-button{
+    border: 1px solid #598d66;
+    padding: 20px 60px;
+    width: 154px;
+    height: 50px;
+    color: #598d66;
+}
+@media (min-width:690px)
+{
+    .g-container
+    {
+        max-width:  100%;
+        padding: 0 39px;
+        /* margin: 0 auto; */
+      
+    }   
+    .g-button
+    {
+    border: 1px solid #598d66;
+    padding: 20px 60px;
+    width: 210px;
+    height: 60px;
+    color: #598d66;
+    }
+}
+@media (min-width:1440px)
+{
+    .g-container
+    {
+        max-width:  100%;
+        padding: 0 165px;
+        /* margin: 0 auto; */
+    }   
+    .g-button
+    {
+    border: 1px solid #598d66;
+    padding: 20px 60px;
+    width: 227px;
+    height: 65px;
+    color: #598d66;
+    }
+}
